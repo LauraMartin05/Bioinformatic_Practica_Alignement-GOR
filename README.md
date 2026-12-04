@@ -13,6 +13,7 @@ This was a group project for the bioinformatics programming lab (ProPra) at LMU/
 
 - **Alignment:** Laura Martin, Toan David Huynh Ngoc
 - **GOR:** Daniel Bernardi, Lucas Nassonov
+- **Read-me and transfer from gitlab to github:** Daniel Bernardi
 
 ## Folders
 
